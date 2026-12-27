@@ -30,17 +30,17 @@
     "zod": "4.6.4"
   },
   "devDependencies": {
-    "@playwright/test": "1.63.0",
-    "@tailwindcss/vite": "4.3.3",
-    "@types/bun": "1.4.2",
+    "@playwright/test": "1.66.1",
+    "@tailwindcss/vite": "4.3.5",
+    "@types/bun": "1.5.0",
     "@types/react": "19.3.0",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.1",
-    "prettier": "3.9.6",
+    "@vitejs/plugin-react": "6.4.0",
+    "prettier": "3.10.3",
     "prettier-plugin-tailwindcss": "^0.8.1",
-    "skills": "1.5.26",
-    "tailwindcss": "4.3.3",
-    "typescript": "7.0.2",
-    "vite": "8.3.0"
+    "skills": "1.12.2",
+    "tailwindcss": "4.3.5",
+    "typescript": "7.1.2",
+    "vite": "8.4.6"
   }
 }
